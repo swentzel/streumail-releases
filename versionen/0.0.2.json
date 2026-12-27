@@ -1,0 +1,14 @@
+{
+  "version": "0.0.2",
+  "pub_date": "2026-12-27T10:42:50.663Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.0.2/StreuMail_0.0.2_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFakpYWlFiN3VXdU9FVENVS0JvWStXZzJBNU96RURYa2xMUU5EZGhQM2gwTXlNSzBwSDdmUW82WVkxWXFPaGxCRDA4YW9ubTRZOVh6VjQvbEJKRkNTZnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY3NjE1CWZpbGU6U3RyZXVNYWlsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMgp3VW9WK2RocTRnOVpjYTZpNURlWm00ZmplYmVwSlVHMTVvKzZnUVBrRGNlQm5OZnFIdWlKdWExRkNVdWFMZXNxZUgvRDZmVTNvZkxBQndXb3FvUEVCdz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.0.2/StreuMail_0.0.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFak1jTTUyZTcvREd2UlhDYzYwd1B0ZE9ic2hNNURPamtBVHFJUWtFS2grUy9tZEZDdXJ1TUZaSlBmU0x3akJlUmFRV205NVg3bDQ3KzZCSXI0bXlzdFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY4MTUyCWZpbGU6U3RyZXVNYWlsXzAuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuMgpHUUYxYUpKMWxwb2tkbnBPZFlTOXpNQ2VWYjMzUzZRZVFMY01ianB5OE9WRFEvdjI3TUdocytFdzBjSkhXd1l2cFlqNkZHVVZFOEt4LzFhM2RiRXpDdz09Cg=="
+    }
+  }
+}
