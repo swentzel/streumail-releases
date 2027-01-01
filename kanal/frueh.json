@@ -1,14 +1,14 @@
 {
-  "version": "0.1.5",
-  "pub_date": "2026-12-30T18:37:46.900Z",
+  "version": "0.3.1",
+  "pub_date": "2027-01-01T06:02:56.266Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.1.5/StreuMail_0.1.5_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFakZsT09DU0ljNW54TnRrWS9lSGVvZW1yNjVvTXF1amdtUkVrem1WNXQ4RmZNM2N4eTFpRlZSdFZNcHAwb3BzOHJVdzZkZzhDaXIyTFRua25xdWdobUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU1MjU2CWZpbGU6U3RyZXVNYWlsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQpxaUtjdHJpT1RMSVhaYVozOGZUVGJEN2xYMnUrSlE1b2JYQS8rNFU0MWJCc3RKZjY4UVlZaSsrTzE4VmhzcUdnYTdlVkIzeE5GNE1HY0RCSXFUSmxDZz09Cg=="
+      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.3.1/StreuMail_0.3.1_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFak5YTEg2SVo3YlU1VjA4enpjS0lrSzV3S0IrRVJjRDBZRkRrUUh1Q2JxTWJGZ1hGNklsS04xVSt5YjRlYjViM2xWNkh4SjJ6YW0wQ3M2dmFZQmszWFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgyNDczCWZpbGU6U3RyZXVNYWlsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMQowOENsbExuT3FpbGJQN0VTelFITy9hN2JrenQ0eElTZUVMQWxUNXFMMlEza2lSTzEwOEpZWnJ1UDNyb21CNWp5T0VadTFZT2dvWWFxdllHUHZYQXdDdz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.1.5/StreuMail_0.1.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFak1SdWh4clJUeWUxc0ZuQS9WZHpiSlduU0doakJsOHdHZmNpUmtUdXVkejJ0UVNET3dwL2EyNTU2TlhGcTFIRElXWC9JWHBnaHlqZjUvWlJnekEzN3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU1ODUwCWZpbGU6U3RyZXVNYWlsXzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQpWNjNkaS9JWUtHMGpNaWtLSXQ5b05pS3VxeWJqVXlGb2lXWUZzclMrZU1ady84bGNPRStuKzM5N25LK2hJUGhad0dPU2RjVjU3OW9ZZ1pFWGhNSzZBdz09Cg=="
+      "url": "https://github.com/swentzel/streumail-releases/releases/download/v0.3.1/StreuMail_0.3.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdytka3dZSXdFak40aXV1a25qZUxaK2pSa0c0WjByUTNVK05nZEtwenIydC9tV0VzNVlwK0FEc3hwcmp0b044UVkxbXhmbjFHTk92M3ovQVZsd0pIM3UybWdSMWUzQlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgzMzU4CWZpbGU6U3RyZXVNYWlsXzAuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQo4TUx0bzhqYXJMUFFEbmtpTGNSZlkrNXlWMjBBb2VCZys1alVuYjhRU0lqNCtHRSt3RUp2V3B2U05IK0RNSmFWcFhGWTc2MWF3N2RLRm5YNnFNWXNEdz09Cg=="
     }
   }
 }
